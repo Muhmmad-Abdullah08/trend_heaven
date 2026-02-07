@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trend Heaven | Premium Tech Accessories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor Trail Particles -->
+    <div class="cursor-trail"></div>
+    
+    <!-- Navbar with Glassmorphism Effect -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#" class="logo">
+                    <span class="logo-glow">TREND</span> HEAVEN
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">HOME</a></li>
+                    <li><a href="#shop" class="nav-link">SHOP</a></li>
+                    <li><a href="#contact" class="nav-link">CONTACT</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <button class="cart-icon" aria-label="Shopping Cart">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Slider Section -->
+    <section class="hero-slider" id="home">
+        <div class="slider-container">
+            <div class="slide active" style="background-image: linear-gradient(rgba(255, 250, 255, 0.85), rgba(255, 240, 245, 0.9)), url('https://images.unsplash.com/photo-1593640408194-56b934890b48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80')">
+                <div class="slide-content">
+                    <h1 class="slide-title">NEXT-GEN TECH</h1>
+                    <p class="slide-subtitle">Engineered for the future. Crafted for you.</p>
+                    <button class="cta-button pulse">SHOP NOW</button>
+                </div>
+            </div>
+            <div class="slide" style="background-image: linear-gradient(rgba(255, 250, 255, 0.85), rgba(255, 245, 240, 0.9)), url('https://images.unsplash.com/photo-1583394838336-acd977736f90?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80')">
+                <div class="slide-content">
+                    <h1 class="slide-title">IMMERSIVE AUDIO</h1>
+                    <p class="slide-subtitle">Crystal clarity with adaptive noise cancellation</p>
+                    <button class="cta-button pulse">EXPLORE SOUND</button>
+                </div>
+            </div>
+            <div class="slide" style="background-image: linear-gradient(rgba(255, 250, 255, 0.85), rgba(255, 250, 240, 0.9)), url('https://images.unsplash.com/photo-1605724199843-5e5b5f9b8a5e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80')">
+                <div class="slide-content">
+                    <h1 class="slide-title">PRECISION GAMING</h1>
+                    <p class="slide-subtitle">Zero-latency control with ergonomic design</p>
+                    <button class="cta-button pulse">LEVEL UP</button>
+                </div>
+            </div>
+        </div>
+        <button class="slider-arrow prev" aria-label="Previous Slide">❮</button>
+        <button class="slider-arrow next" aria-label="Next Slide">❯</button>
+        <div class="slider-dots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+        </div>
+    </section>
+
+    <!-- Tech Ticker Marquee -->
+    <section class="tech-ticker">
+        <div class="ticker-wrapper">
+            <div class="ticker-content">
+                <span>AI-Powered • Free Shipping • 7-Day Replacement • Military-Grade Durability • 24/7 Support • Quantum Encryption • Lifetime Warranty • Carbon Neutral Shipping •</span>
+                <span>AI-Powered • Free Shipping • 7-Day Replacement • Military-Grade Durability • 24/7 Support • Quantum Encryption • Lifetime Warranty • Carbon Neutral Shipping •</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid Section -->
+    <section class="products-section" id="shop">
+        <div class="section-header">
+            <h2 class="section-title">FEATURED COLLECTIONS</h2>
+            <div class="section-divider"></div>
+        </div>
+        
+        <div class="product-grid">
+            <!-- Product 1: Smartwatch -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Nebula X1 Smartwatch">
+                    <div class="product-badge">NEW</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Nebula X1 Smartwatch</h3>
+                    <div class="product-price">$299.99</div>
+                    <div class="product-specs">
+                        <table>
+                            <tr>
+                                <td>Battery</td>
+                                <td>7 days</td>
+                            </tr>
+                            <tr>
+                                <td>Connectivity</td>
+                                <td>BT 5.3, WiFi 6</td>
+                            </tr>
+                            <tr>
+                                <td>Display</td>
+                                <td>1.78" AMOLED</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <button class="add-to-cart" data-product="Nebula X1 Smartwatch" data-price="299.99">
+                        <span class="button-text">ADD TO CART</span>
+                        <svg class="cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Product 2: Wireless Earbuds -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Aurora Buds Pro">
+                    <div class="product-badge">BESTSELLER</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Aurora Buds Pro</h3>
+                    <div class="product-price">$189.99</div>
+                    <div class="product-specs">
+                        <table>
+                            <tr>
+                                <td>Battery</td>
+                                <td>32 hrs (w/case)</td>
+                            </tr>
+                            <tr>
+                                <td>Connectivity</td>
+                                <td>BT 5.2, LE Audio</td>
+                            </tr>
+                            <tr>
+                                <td>Features</td>
+                                <td>ANC, Transparency</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <button class="add-to-cart" data-product="Aurora Buds Pro" data-price="189.99">
+                        <span class="button-text">ADD TO CART</span>
+                        <svg class="cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Product 3: Gaming Mouse -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1604719912209-22f58b684e1f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Vortex Gaming Mouse">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Vortex Gaming Mouse</h3>
+                    <div class="product-price">$129.99</div>
+                    <div class="product-specs">
+                        <table>
+                            <tr>
+                                <td>Sensor</td>
+                                <td>26K DPI Optical</td>
+                            </tr>
+                            <tr>
+                                <td>Connectivity</td>
+                                <td>2.4GHz / BT / Wired</td>
+                            </tr>
+                            <tr>
+                                <td>Battery</td>
+                                <td>110 hrs (BT mode)</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <button class="add-to-cart" data-product="Vortex Gaming Mouse" data-price="129.99">
+                        <span class="button-text">ADD TO CART</span>
+                        <svg class="cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Product 4: Mechanical Keyboard -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1587829741301-d4f9928086b3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Phantom Mechanical Keyboard">
+                    <div class="product-badge">LIMITED</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Phantom Mechanical Keyboard</h3>
+                    <div class="product-price">$249.99</div>
+                    <div class="product-specs">
+                        <table>
+                            <tr>
+                                <td>Switches</td>
+                                <td>Optical Maglev</td>
+                            </tr>
+                            <tr>
+                                <td>Connectivity</td>
+                                <td>Tri-mode (2.4GHz/BT/USB-C)</td>
+                            </tr>
+                            <tr>
+                                <td>Lighting</td>
+                                <td>Per-key RGB</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <button class="add-to-cart" data-product="Phantom Mechanical Keyboard" data-price="249.99">
+                        <span class="button-text">ADD TO CART</span>
+                        <svg class="cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <div class="contact-content">
+                <h2 class="contact-title">CONNECT WITH US</h2>
+                <p class="contact-subtitle">Experience the future of tech retail. Our specialists are ready to elevate your digital lifestyle.</p>
+                <div class="contact-methods">
+                    <div class="contact-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        <span>+1 (800) TREND-HEAVEN</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22 6 12 13 2 6"></polyline>
+                        </svg>
+                        <span>hello@trendheaven.tech</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span>San Francisco, CA</span>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="contact-visual">
+                <div class="circuit-board">
+                    <div class="circuit-line h1"></div>
+                    <div class="circuit-line v1"></div>
+                    <div class="circuit-line h2"></div>
+                    <div class="circuit-line v2"></div>
+                    <div class="circuit-node n1"></div>
+                    <div class="circuit-node n2"></div>
+                    <div class="circuit-node n3"></div>
+                    <div class="circuit-node n4"></div>
+                    <div class="circuit-chip">
+                        <div class="chip-glow"></div>
+                        TREND HEAVEN
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-glow">TREND</span> HEAVEN
+                </div>
+                <p>Redefining premium tech accessories since 2023. Where innovation meets elegance.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>SHOP</h4>
+                    <a href="#">Smartwear</a>
+                    <a href="#">Audio</a>
+                    <a href="#">Gaming</a>
+                    <a href="#">Accessories</a>
+                </div>
+                <div class="link-group">
+                    <h4>SUPPORT</h4>
+                    <a href="#">Contact Us</a>
+                    <a href="#">Shipping Policy</a>
+                    <a href="#">Returns & Warranty</a>
+                    <a href="#">FAQ</a>
+                </div>
+                <div class="link-group">
+                    <h4>COMPANY</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Sustainability</a>
+                    <a href="#">Press</a>
+                </div>
+            </div>
+            <div class="footer-legal">
+                <p>&copy; 2026 Trend Heaven Technologies. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="neon-accent"></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
